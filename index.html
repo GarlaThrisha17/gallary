@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🖼 Image Gallery</h1>
+
+    <!-- Search -->
+    <input type="text" id="searchInput" placeholder="Search images...">
+
+    <!-- Category Buttons -->
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="animals">Animals</button>
+        <button class="filter-btn" data-category="tech">Technology</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery">
+
+        <div class="image-card nature">
+            <img src="https://picsum.photos/400/300?random=1" alt="Forest nature">
+        </div>
+
+        <div class="image-card animals">
+            <img src="https://picsum.photos/400/300?random=2" alt="Dog animals">
+        </div>
+
+        <div class="image-card tech">
+            <img src="https://picsum.photos/400/300?random=3" alt="Laptop tech">
+        </div>
+
+        <div class="image-card nature">
+            <img src="https://picsum.photos/400/300?random=4" alt="Mountain nature">
+        </div>
+
+        <div class="image-card animals">
+            <img src="https://picsum.photos/400/300?random=5" alt="Cat animals">
+        </div>
+
+        <div class="image-card tech">
+            <img src="https://picsum.photos/400/300?random=6" alt="Phone tech">
+        </div>
+
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modalImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
